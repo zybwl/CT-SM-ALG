@@ -1,0 +1,22 @@
+CREATE release\libmathlib.a
+ADDMOD release\circle.o
+ADDMOD release\line.o
+ADDMOD release\arc_path.o
+ADDMOD release\b_spline_path.o
+ADDMOD release\bezier_path.o
+ADDMOD release\conical_helix_path.o
+ADDMOD release\helix_path.o
+ADDMOD release\line_path.o
+ADDMOD release\nurbs_path.o
+ADDMOD release\path_intersect.o
+ADDMOD release\spiral_path.o
+ADDMOD release\cylinder_surface.o
+ADDMOD release\flat_surface.o
+ADDMOD release\surface.o
+ADDMOD release\cuboid.o
+ADDMOD release\cylinder.o
+ADDMOD release\zone.o
+ADDMOD release\equation_solving.o
+ADDMOD release\inequality_solving.o
+ADDMOD release\math_common.o
+SAVE

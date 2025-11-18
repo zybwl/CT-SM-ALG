@@ -1,0 +1,22 @@
+CREATE debug\libmathlib.a
+ADDMOD debug\circle.o
+ADDMOD debug\line.o
+ADDMOD debug\arc_path.o
+ADDMOD debug\b_spline_path.o
+ADDMOD debug\bezier_path.o
+ADDMOD debug\conical_helix_path.o
+ADDMOD debug\helix_path.o
+ADDMOD debug\line_path.o
+ADDMOD debug\nurbs_path.o
+ADDMOD debug\path_intersect.o
+ADDMOD debug\spiral_path.o
+ADDMOD debug\cylinder_surface.o
+ADDMOD debug\flat_surface.o
+ADDMOD debug\surface.o
+ADDMOD debug\cuboid.o
+ADDMOD debug\cylinder.o
+ADDMOD debug\zone.o
+ADDMOD debug\equation_solving.o
+ADDMOD debug\inequality_solving.o
+ADDMOD debug\math_common.o
+SAVE
